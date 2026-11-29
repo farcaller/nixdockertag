@@ -1,5 +1,5 @@
 {
   image = "ghcr.io/farcaller/tiddlywiki-docker";
   followTag = "latest";
-  hash = "cdcd6c1e8eb172954ee8500e6dec04e4dcf56a521e008dfde489944f3ba97993";
+  hash = "93653b1acafc29fbf9fddb15b1057fd0ee1d9df4f2a5a835c3adf2993f5a041c";
 }

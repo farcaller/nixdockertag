@@ -1,5 +1,5 @@
 {
   image = "ghcr.io/farcaller/powerdns-docker";
   followTag = "latest";
-  hash = "af42cb3540e5d9ddc33eb486395b048c1997476560fe483e33c3919916ae06c8";
+  hash = "3a53ab749bddcb3c688518e32feadcd15b783af5b0f3501cf60ce2ca9fde1b3f";
 }

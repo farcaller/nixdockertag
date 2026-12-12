@@ -1,5 +1,5 @@
 {
   image = "ghcr.io/tailscale/golink";
   followTag = "main";
-  hash = "842eddcb7ea255800ce55efe945b68fb76e87184a41452b40b5cfcbf198011d7";
+  hash = "c7bd23d468493ff97fc6d1a70ad50913daca585c2c89ce6fb50cced284a82d3e";
 }

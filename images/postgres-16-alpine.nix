@@ -1,5 +1,5 @@
 {
   image = "postgres";
   followTag = "16-alpine";
-  hash = "38fc304aa5b136f221507ef048367b45c83eb46f171b72bb944de128966a79d6";
+  hash = "32d89e53fae4fdd5b1dfc4d5b3bab30ddc63bc11828467ac89f80e4fcb9ae585";
 }

@@ -1,5 +1,5 @@
 {
   image = "ghcr.io/farcaller/wordpress-docker";
   followTag = "latest";
-  hash = "95b3626b72359d6a0c9eae950a686c29e21097e050e4e9aa3b16c5f1b06506b6";
+  hash = "59b39b54a142cc60cb122c85a041995d8269d5db639883733ad7abd5bc147283";
 }

@@ -1,5 +1,5 @@
 {
   image = "registry-1.docker.io/homebridge/homebridge";
   followTag = "latest";
-  hash = "55efcde3ecd2252dcc6ca677290ff13127e0030d783fa7e9f5d73dcfe9dfd51f";
+  hash = "3d3a8e879f5ac59800b666a779b24ce5f1fb7cf3a1b418175907a25aaf50bf62";
 }
